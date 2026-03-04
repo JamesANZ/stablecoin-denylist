@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stablecoin Denylist</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Stablecoin Denylist</h1>
+      <p>
+        OFAC + USDC, USDT, PayPal USD, USDS (USDP) blacklists — merged for
+        smart contract use.
+      </p>
+    </header>
+    <main>
+      <section class="summary">
+        <h2>Summary</h2>
+        <div class="cards" id="summary-cards"></div>
+      </section>
+      <section class="sources">
+        <h2>By source</h2>
+        <div id="source-tabs"></div>
+        <div id="source-content"></div>
+      </section>
+      <section class="denylist">
+        <h2>Merged denylist (for smart contract)</h2>
+        <p>
+          <button type="button" id="copy-json">Copy JSON array</button>
+          <button type="button" id="download-json">Download denylist.json</button>
+        </p>
+        <div class="denylist-meta" id="denylist-meta"></div>
+        <div class="address-list" id="denylist-addresses"></div>
+      </section>
+    </main>
+    <!-- DENYLIST_DATA_PLACEHOLDER -->
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "stablecoin-denylist",
+  "version": "1.0.0",
+  "description": "OFAC + stablecoin blacklist monitor (USDC, USDT, PYUSD, USDS) with merged denylist for smart contracts",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "sync": "node scripts/run-sync.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.0",
+    "express": "^4.21.0"
+  }
+}
